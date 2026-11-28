@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Day 13 - CSS Box Model and Spacing</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Day 13 - CSS Box Model and Spacing</h1>
+
+    <!-- Task 1: Box Anatomy -->
+    <section>
+        <h2>Task 1: Box Anatomy</h2>
+
+        <div class="box content-box">
+            Normal Box
+        </div>
+
+        <p>Content: 200px x 100px</p>
+        <p>Padding box: 240px x 140px</p>
+        <p>Border box: 250px x 150px</p>
+        <p>Total space with margin: 310px x 210px</p>
+    </section>
+
+
+    <!-- Task 2: Box Sizing -->
+    <section>
+        <h2>Task 2: Box Sizing</h2>
+
+        <div class="box content-box">
+            Content Box
+        </div>
+
+        <div class="box border-box">
+            Border Box
+        </div>
+
+        <p>Content-box visible width: 250px</p>
+        <p>Border-box visible width: 200px</p>
+        <p>Difference: 50px</p>
+    </section>
+
+
+    <!-- Task 3: Padding Shorthand -->
+    <section>
+        <h2>Task 3: Padding Shorthand</h2>
+
+        <div class="padding-box padding-one">
+            Padding: 10px
+        </div>
+
+        <div class="padding-box padding-two">
+            Padding: 10px 30px
+        </div>
+
+        <div class="padding-box padding-three">
+            Padding: 10px 30px 20px
+        </div>
+
+        <div class="padding-box padding-four">
+            Padding: 5px 10px 15px 20px
+        </div>
+    </section>
+
+
+    <!-- Task 4: Centering with Max Width -->
+    <section>
+        <h2>Task 4: Centering with Max-Width</h2>
+
+        <div class="container">
+            Responsive Container - Max Width 600px
+        </div>
+
+        <div class="fixed-container">
+            Fixed Width Container - 600px
+        </div>
+    </section>
+
+
+    <!-- Task 5: Margin Collapsing -->
+    <section>
+        <h2>Task 5: Margin Collapsing</h2>
+
+        <p class="first-para">
+            This is the first paragraph.
+        </p>
+
+        <p class="second-para">
+            This is the second paragraph.
+        </p>
+
+        <p>Expected gap: 60px</p>
+        <p>Actual gap: 40px</p>
+    </section>
+
+
+    <!-- Task 6: Inline vs Block -->
+    <section>
+        <h2>Task 6: Inline vs Block</h2>
+
+        <h3>Inline Spans</h3>
+
+        <span class="inline-span">Span One</span>
+        <span class="inline-span">Span Two</span>
+        <span class="inline-span">Span Three</span>
+
+        <h3>Inline-Block Spans</h3>
+
+        <span class="inline-block-span">Span One</span>
+        <span class="inline-block-span">Span Two</span>
+        <span class="inline-block-span">Span Three</span>
+
+        <h3>Anchor as Button</h3>
+
+        <a href="#" class="btn">Click Here</a>
+    </section>
+
+
+    <!-- Task 7: Borders, Radius and Shadow -->
+    <section>
+        <h2>Task 7: Borders, Radius and Shadow</h2>
+
+        <div class="card">
+            <h3>My Practice Card</h3>
+            <p>This card has a border, rounded corners and shadow.</p>
+        </div>
+
+        <h3>Circle Example</h3>
+
+        <div class="circle"></div>
+    </section>
+
+
+    <!-- Task 8: Form Spacing -->
+    <section>
+        <h2>Task 8: Form Spacing</h2>
+
+        <h3>Before Fix - Without Border Box</h3>
+
+        <form class="form-demo">
+
+            <div class="field">
+                <label for="demo-name">Name</label>
+                <input type="text" id="demo-name"
+                    placeholder="Enter your name">
+            </div>
+
+            <div class="field">
+                <label for="demo-email">Email</label>
+                <input type="email" id="demo-email"
+                    placeholder="Enter your email">
+            </div>
+
+            <div class="field">
+                <label for="demo-phone">Phone</label>
+                <input type="tel" id="demo-phone"
+                    placeholder="Enter your phone">
+            </div>
+
+        </form>
+
+        <h3>After Fix - With Border Box</h3>
+
+        <form class="form-fixed">
+
+            <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your name">
+            </div>
+
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email">
+            </div>
+
+            <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter your phone">
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Task 9: Debug Challenge -->
+    <section>
+        <h2>Task 9: Debug Challenge</h2>
+
+        <div class="debug-card">
+            Corrected CSS Card
+        </div>
+
+        <p>All six CSS mistakes have been corrected.</p>
+    </section>
+
+
+</body>
+</html>
