@@ -1,0 +1,162 @@
+/* Day 11 Mini Project: Student Registration Form
+   Theme follows the 60-30-10 colour rule:
+   60% page background, 30% white form surface, 10% primary/accent details.
+*/
+
+:root {
+    /* Main theme colours */
+    --primary: #174A6E;
+    --accent: #0B6B69;
+    --bg: #F3F6FA;
+    --text: #243447;
+    --error: #B42318;
+
+    /* Supporting colours are also stored as variables */
+    --surface: #FFFFFF;
+    --border: #C9D2DC;
+    --muted: #596579;
+    --shadow: rgba(23, 74, 110, 0.12);
+    --focus-ring: rgba(11, 107, 105, 0.18);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 520px;
+    margin: 24px auto;
+    padding: 28px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px var(--shadow);
+}
+
+.page-header {
+    margin: -28px -28px 26px;
+    padding: 22px 28px;
+    background: var(--primary);
+    border-radius: 11px 11px 0 0;
+}
+
+h1 {
+    margin: 0;
+    color: var(--surface);
+    font-size: 28px;
+    text-align: center;
+}
+
+.intro {
+    margin: 8px 0 0;
+    color: var(--surface);
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.required {
+    color: var(--error);
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background-color: var(--surface);
+    color: var(--text);
+    font: inherit;
+}
+
+input::placeholder {
+    color: var(--muted);
+    opacity: 1;
+}
+
+input:focus {
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+input:invalid:not(:placeholder-shown) {
+    border-color: var(--error);
+}
+
+.hint {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+button {
+    width: 100%;
+    padding: 13px 16px;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--primary);
+    color: var(--surface);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--accent);
+}
+
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.form-note {
+    margin: 16px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .form-box {
+        margin: 8px auto;
+        padding: 20px;
+    }
+
+    .page-header {
+        margin: -20px -20px 22px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
