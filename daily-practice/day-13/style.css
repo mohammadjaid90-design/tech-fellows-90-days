@@ -1,0 +1,330 @@
+
+/* =====================================
+   GLOBAL BOX SIZING RESET
+   ===================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   GENERAL PAGE STYLING
+   ===================================== */
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #1f4e79;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    color: #1f4e79;
+}
+
+
+/* =====================================
+   TASK 1: BOX ANATOMY
+   ===================================== */
+
+.box {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid navy;
+    margin: 30px;
+    background-color: lightblue;
+}
+
+/* Task 1 uses content-box for the calculation.
+   Content: 200px x 100px
+   Padding box: 240px x 140px
+   Border box: 250px x 150px
+   Total with margin: 310px x 210px */
+
+.content-box {
+    box-sizing: content-box;
+}
+
+
+/* =====================================
+   TASK 2: BOX SIZING
+   ===================================== */
+
+.border-box {
+    box-sizing: border-box;
+    background-color: lightgreen;
+}
+
+/* Content-box visible width: 250px
+   Border-box visible width: 200px
+   Difference: 50px
+
+   Border-box content width:
+   200 - 40 - 10 = 150px */
+
+
+/* =====================================
+   TASK 3: PADDING SHORTHAND
+   ===================================== */
+
+.padding-box {
+    background-color: lightyellow;
+    border: 2px solid #1f4e79;
+    margin: 10px;
+}
+
+/* Top 10px, Right 10px,
+   Bottom 10px, Left 10px */
+.padding-one {
+    padding: 10px;
+}
+
+/* Top 10px, Right 30px,
+   Bottom 10px, Left 30px */
+.padding-two {
+    padding: 10px 30px;
+}
+
+/* Top 10px, Right 30px,
+   Bottom 20px, Left 30px */
+.padding-three {
+    padding: 10px 30px 20px;
+}
+
+/* Top 5px, Right 10px,
+   Bottom 15px, Left 20px */
+.padding-four {
+    padding: 5px 10px 15px 20px;
+}
+
+
+/* =====================================
+   TASK 4: CENTERING WITH MAX-WIDTH
+   ===================================== */
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #1f4e79;
+    padding: 20px;
+    background-color: lightgreen;
+}
+
+/* max-width makes the container flexible.
+   margin: 0 auto gives equal left and right space. */
+
+.fixed-container {
+    width: 600px;
+    margin: 20px auto;
+    border: 1px solid red;
+    padding: 20px;
+    background-color: lightyellow;
+}
+
+/* Fixed width can overflow on narrow screens. */
+
+
+/* =====================================
+   TASK 5: MARGIN COLLAPSING
+   ===================================== */
+
+.first-para {
+    margin-top: 0;
+    margin-bottom: 40px;
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.second-para {
+    margin-top: 20px;
+    margin-bottom: 0;
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+/* Expected gap: 60px
+   Actual gap: 40px
+   Reason: Vertical margins collapse.
+   The larger margin wins. */
+
+
+/* =====================================
+   TASK 6: INLINE VS BLOCK
+   ===================================== */
+
+.inline-span {
+    display: inline;
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: pink;
+}
+
+/* Inline elements ignore width, height
+   and vertical margins. */
+
+.inline-block-span {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: lightgreen;
+}
+
+/* Inline-block accepts width, height
+   and vertical margins. */
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    background: #1f4e79;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   TASK 7: BORDERS, RADIUS AND SHADOW
+   ===================================== */
+
+.card {
+    padding: 20px;
+    border: 2px solid #1f4e79;
+    border-bottom: 4px solid #ff7a00;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Shadow takes no space and does not
+   affect the layout. */
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+}
+
+
+/* =====================================
+   TASK 8: FORM SPACING
+   ===================================== */
+
+/* Spacing scale from Day 13 Study Notes */
+
+:root {
+    --space-1: 0.5rem;   /* 8px */
+    --space-2: 1rem;     /* 16px */
+    --space-3: 1.5rem;   /* 24px */
+    --space-4: 2rem;     /* 32px */
+}
+
+/* Form before fix */
+
+.form-demo {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    overflow-x: auto;
+    border: 1px solid red;
+}
+
+/* Without border-box, width: 100%
+   plus padding and border makes input
+   wider than its container. */
+
+.form-demo input {
+    box-sizing: content-box;
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Form after fix */
+
+.form-fixed {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid green;
+}
+
+/* Global border-box reset fixes
+   the input width problem. */
+
+.field {
+    margin-bottom: var(--space-2);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.form-fixed input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.form-fixed button {
+    padding: 0.6rem 1.2rem;
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+
+/* =====================================
+   TASK 9: DEBUG CHALLENGE
+   ===================================== */
+
+.debug-card {
+    width: 300px;
+    padding: 10px 20px 30px 40px;
+    margin: 20px auto;
+    border: 2px solid red;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: lightyellow;
+}
+
+/* Six mistakes corrected:
+
+   1. width: 300; changed to width: 300px;
+      because width needs a unit.
+
+   2. Padding had five values.
+      Maximum four values are allowed.
+
+   3. margin: 0 center; changed to margin: 0 auto;
+
+   4. border: 2px red solid 1px;
+      changed to border: 2px solid red;
+
+   5. border-radius: 10; changed to 10px;
+
+   6. box-sizing: border; changed to border-box;
+*/
