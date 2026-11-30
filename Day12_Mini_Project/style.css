@@ -1,0 +1,244 @@
+
+/* =================================
+   ROOT VARIABLES
+================================= */
+
+:root {
+    /* Colors */
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --background-color: #f1f5f9;
+    --card-color: #ffffff;
+    --text-color: #333333;
+    --border-color: #cbd5e1;
+    --hint-color: #64748b;
+    --required-color: #dc2626;
+    --white-color: #ffffff;
+
+    /* Fonts */
+    --font-heading: 'Poppins', Arial, sans-serif;
+    --font-body: 'Inter', Arial, sans-serif;
+}
+
+
+/* =================================
+   BODY
+================================= */
+
+body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background-color: var(--background-color);
+    color: var(--text-color);
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   MAIN FORM BOX
+================================= */
+
+.form-box {
+    max-width: 32rem;
+    margin: 2rem auto;
+    padding: 2rem;
+
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+}
+
+
+/* =================================
+   PAGE HEADER
+================================= */
+
+.page-header {
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+
+/* =================================
+   INTRO PARAGRAPH
+================================= */
+
+.intro {
+    max-width: 65ch;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+
+/* =================================
+   FORM GROUP
+================================= */
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+
+/* =================================
+   REQUIRED STAR
+================================= */
+
+.required {
+    color: var(--required-color);
+}
+
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
+input,
+textarea,
+select,
+button {
+    font: inherit;
+    color: var(--white-color);
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.4rem;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   INPUT PLACEHOLDER
+================================= */
+
+input::placeholder {
+    font-style: italic;
+    color: var(--hint-color);
+}
+
+
+/* =================================
+   HINT TEXT
+================================= */
+
+.hint {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    color: var(--hint-color);
+}
+
+
+/* =================================
+   REGISTER BUTTON
+================================= */
+
+button {
+    width: 100%;
+    padding: 0.8rem;
+
+    background-color: var(--primary-color);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 0.4rem;
+
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--primary-hover);
+}
+
+
+/* =================================
+   FORM NOTE
+================================= */
+
+.form-note {
+    font-size: 0.85rem;
+    text-align: center;
+    color: var(--hint-color);
+    margin-top: 1rem;
+}
+
+
+/* =================================
+   LOGIN LINK
+================================= */
+
+.login-link {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.login-link a:link {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.login-link a:visited {
+    color: purple;
+}
+
+.login-link a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+.login-link a:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.login-link a:active {
+    color: var(--required-color);
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 1rem;
+    }
+
+    .form-box {
+        padding: 1.25rem;
+        margin: 1rem auto;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+}
