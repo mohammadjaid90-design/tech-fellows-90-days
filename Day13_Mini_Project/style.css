@@ -1,0 +1,283 @@
+
+/* =================================
+   GLOBAL RESET
+================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   ROOT VARIABLES
+================================= */
+
+:root {
+
+    /* Colors */
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --background-color: #f1f5f9;
+    --card-color: #ffffff;
+    --text-color: #333333;
+    --border-color: #cbd5e1;
+    --hint-color: #64748b;
+    --required-color: #dc2626;
+    --white-color: #ffffff;
+
+    /* Fonts */
+    --font-heading: 'Poppins', Arial, sans-serif;
+    --font-body: 'Inter', Arial, sans-serif;
+
+    /* Spacing Scale */
+    --space-1: 0.5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2rem;
+}
+
+
+/* =================================
+   BODY
+================================= */
+
+body {
+    margin: 0;
+    padding: var(--space-2);
+
+    min-height: 100vh;
+
+    background-color: var(--background-color);
+    color: var(--text-color);
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   MAIN FORM CARD
+================================= */
+
+.form-box {
+    width: 100%;
+    max-width: 480px;
+
+    margin: var(--space-4) auto;
+    padding: var(--space-4);
+
+    background-color: var(--card-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =================================
+   PAGE HEADER
+================================= */
+
+.page-header {
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+
+    margin: 0 0 var(--space-1);
+}
+
+
+/* =================================
+   INTRO PARAGRAPH
+================================= */
+
+.intro {
+    max-width: 65ch;
+
+    margin: 0 auto var(--space-3);
+
+    text-align: center;
+}
+
+
+/* =================================
+   FORM FIELDS
+================================= */
+
+.field {
+    margin-bottom: var(--space-2);
+}
+
+
+/* =================================
+   LABELS
+================================= */
+
+label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    margin-bottom: 0.25rem;
+}
+
+
+/* =================================
+   REQUIRED STAR
+================================= */
+
+.required {
+    color: var(--required-color);
+}
+
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
+input,
+textarea,
+select,
+button {
+    font: inherit;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+
+    padding: 0.75rem;
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+
+/* =================================
+   INPUT PLACEHOLDER
+================================= */
+
+input::placeholder {
+    font-style: italic;
+    color: var(--hint-color);
+}
+
+
+/* =================================
+   HINT TEXT
+================================= */
+
+.hint {
+    display: block;
+
+    font-size: 0.85rem;
+    color: var(--hint-color);
+
+    margin-top: 0.25rem;
+}
+
+
+/* =================================
+   REGISTER BUTTON
+================================= */
+
+button {
+    display: block;
+    width: 100%;
+
+    padding: 0.85rem;
+
+    margin-top: var(--space-3);
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    border: none;
+    border-radius: 8px;
+
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--primary-hover);
+}
+
+
+/* =================================
+   FORM NOTE
+================================= */
+
+.form-note {
+    font-size: 0.85rem;
+    text-align: center;
+    color: var(--hint-color);
+
+    margin-top: var(--space-2);
+}
+
+
+/* =================================
+   LOGIN LINK
+================================= */
+
+.login-link {
+    margin-top: var(--space-3);
+    text-align: center;
+}
+
+.login-link a:link {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.login-link a:visited {
+    color: purple;
+}
+
+.login-link a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+.login-link a:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.login-link a:active {
+    color: var(--required-color);
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 480px) {
+
+    .form-box {
+        padding: var(--space-2);
+        margin: var(--space-2) auto;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+}
