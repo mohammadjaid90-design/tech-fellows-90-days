@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Student Registration Form</h1>
+    <p>Welcome! Complete the form to register for your course.</p>
+  </header>
+
+  <main class="container">
+    <p class="intro">Please enter your details carefully. Fields marked with <span class="required">*</span> are required.</p>
+
+    <form id="form" action="#" method="post">
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <div class="field">
+          <label for="name">Full Name <span class="required">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" minlength="2" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address <span class="required">*</span></label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone Number <span class="required">*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter 10 digit number" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" title="Enter exactly 10 digits" required>
+          <small class="hint">Enter exactly 10 digits.</small>
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of Birth <span class="required">*</span></label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div class="field">
+          <label for="age">Age <span class="required">*</span></label>
+          <input type="number" id="age" name="age" min="15" max="100" required>
+        </div>
+
+        <div class="field">
+          <label for="website">Website</label>
+          <input type="url" id="website" name="website" placeholder="https://example.com">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Details</legend>
+
+        <div class="field">
+          <label for="course">Select Course <span class="required">*</span></label>
+          <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="mern">MERN Stack</option>
+            <option value="python">Python</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span class="group-label">Gender <span class="required">*</span></span>
+          <div class="choice"><input type="radio" id="male" name="gender" value="Male" required><label for="male">Male</label></div>
+          <div class="choice"><input type="radio" id="female" name="gender" value="Female"><label for="female">Female</label></div>
+          <div class="choice"><input type="radio" id="other" name="gender" value="Other"><label for="other">Other</label></div>
+        </div>
+
+        <div class="field">
+          <span class="group-label">Study Mode <span class="required">*</span></span>
+          <div class="choice"><input type="radio" id="online" name="mode" value="Online" required><label for="online">Online</label></div>
+          <div class="choice"><input type="radio" id="offline" name="mode" value="Offline"><label for="offline">Offline</label></div>
+        </div>
+
+        <div class="field">
+          <span class="group-label">Hobbies / Skills</span>
+          <div class="choice"><input type="checkbox" id="reading" name="hobbies" value="Reading"><label for="reading">Reading</label></div>
+          <div class="choice"><input type="checkbox" id="sports" name="hobbies" value="Sports"><label for="sports">Sports</label></div>
+          <div class="choice"><input type="checkbox" id="coding" name="hobbies" value="Coding"><label for="coding">Coding</label></div>
+          <div class="choice"><input type="checkbox" id="music" name="hobbies" value="Music"><label for="music">Music</label></div>
+        </div>
+
+
+
+        <div class="choice terms-choice">
+          <input type="checkbox" id="terms" name="terms" value="accepted" required>
+          <label for="terms">I accept the terms and conditions. <span class="required">*</span></label>
+        </div>
+      </fieldset>
+
+      <div class="button-group">
+        <button type="submit" id="btn1" disabled>Submit Registration</button>
+        <button type="reset" class="reset-button">Reset Form</button>
+      </div>
+    </form>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2026 Student Registration Project.</p>
+    <p class="login-link">Already registered? <a href="#">Log in</a></p>
+  </footer>
+</body>
+</html>
