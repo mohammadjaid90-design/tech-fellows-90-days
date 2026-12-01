@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #1d4ed8;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+section {
+    padding: 30px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+    min-height: 200px;
+    scroll-margin-top: 4.5rem;
+}
+
+.box {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background: skyblue;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* TASK 1 */
+.hide {
+    display: none;
+    /* Space removed. Box cannot be clicked. */
+}
+
+/* TASK 2 */
+.relative {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    /* Neighbors do not move. */
+}
+
+/* TASK 3 */
+.card {
+    position: relative;
+    width: 250px;
+    padding: 30px;
+    background: lightblue;
+}
+
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: red;
+    color: white;
+    padding: 8px;
+}
+
+/* TASK 4 */
+.container {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background: lightblue;
+}
+
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.cover {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* TASK 5 */
+.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background: blue;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+}
+
+/* TASK 7 */
+.overlap {
+    position: relative;
+    height: 220px;
+}
+
+.zbox {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    padding: 30px;
+    color: white;
+}
+
+.box1 {
+    top: 10px;
+    left: 10px;
+    background: red;
+    z-index: 1;
+}
+
+.box2 {
+    top: 40px;
+    left: 40px;
+    background: blue;
+    z-index: 2;
+}
+
+.box3 {
+    top: 70px;
+    left: 70px;
+    background: green;
+    z-index: 3;
+}
+
+/* TASK 9 */
+.debug-box {
+    position: relative;
+    display: inline-block;
+    padding: 20px;
+    background: lightgreen;
+}
