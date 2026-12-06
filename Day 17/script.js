@@ -1,5 +1,5 @@
 
-console.log("Day 17 JavaScript Assignment")
+console.log("Day 17 JavaScript Assignme
 
 // ==========================
 // Task 1: Hello JavaScript
