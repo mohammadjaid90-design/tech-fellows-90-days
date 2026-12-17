@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 24 - DOM and Events</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1 id="title">Day 24: The DOM and Events</h1>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+    </header>
+
+    <main>
+
+        <!-- TASK 1 AND 2 -->
+        <section>
+            <h2>Task 1 and 2: Selecting and Changing Elements</h2>
+
+            <p class="note">This is the first note.</p>
+            <p class="note">This is the second note.</p>
+            <p class="note">This is the third note.</p>
+
+            <ul id="four-items">
+                <li>One</li>
+                <li>Two</li>
+                <li>Three</li>
+                <li>Four</li>
+            </ul>
+
+            <p id="content-one">Original paragraph one</p>
+            <p id="content-two">Original paragraph two</p>
+            <p id="content-three">Original paragraph three</p>
+
+            <label>
+                Input value:
+                <input id="sample-input" value="Asha">
+            </label>
+        </section>
+
+        <!-- TASK 3 -->
+        <section>
+            <h2>Task 3: Attributes and Dataset</h2>
+
+            <img
+                id="sample-image"
+                src="https://placehold.co/180x100"
+                alt="Placeholder image"
+            >
+
+            <p>
+                <a id="sample-link" href="#">Open example link</a>
+            </p>
+
+            <button id="disabled-button" type="button">
+                Disabled button
+            </button>
+
+            <div id="user-card"
+                 data-id="5"
+                 data-user-name="Asha">
+                User Card
+            </div>
+        </section>
+
+        <!-- TASK 4 -->
+        <section>
+            <h2>Task 4: Styles and Classes</h2>
+
+            <p id="style-paragraph">
+                Try highlight, big and hidden classes.
+            </p>
+
+            <div id="color-box">Color Box</div>
+        </section>
+
+        <!-- TASK 5 -->
+        <section>
+            <h2>Task 5: Click Counter</h2>
+
+            <button id="plus-button" type="button">+</button>
+            <button id="reset-button" type="button">Reset</button>
+
+            <span id="count">0</span>
+
+            <p id="counter-message" aria-live="polite"></p>
+        </section>
+
+        <!-- TASK 6 -->
+        <section>
+            <h2>Task 6: Create and Remove Elements</h2>
+
+            <input id="todo-input" placeholder="Enter an item">
+
+            <button id="add-todo" type="button">Add</button>
+
+            <p id="todo-error" aria-live="polite"></p>
+
+            <ul id="todo-list"></ul>
+        </section>
+
+        <!-- TASK 7 -->
+        <section>
+            <h2>Task 7: Events and Event Object</h2>
+
+            <button id="event-button" type="button">
+                Click to log event
+            </button>
+
+            <input
+                id="key-input"
+                placeholder="Type and press Enter"
+            >
+
+            <ul id="key-list"></ul>
+
+            <div id="hover-box">
+                Move mouse over this box
+            </div>
+
+            <div id="event-parent">
+                Parent
+                <div id="event-child">
+                    Child (click me)
+                </div>
+            </div>
+        </section>
+
+        <!-- TASK 8 -->
+        <section>
+            <h2>Task 8: Live Input</h2>
+
+            <textarea
+                id="message-input"
+                maxlength="100"
+                placeholder="Maximum 100 characters">
+            </textarea>
+
+            <p id="character-count">0 / 100</p>
+
+            <label>
+                Password:
+                <input id="password-input" type="password">
+            </label>
+
+            <label>
+                <input id="show-password" type="checkbox">
+                Show password
+            </label>
+        </section>
+
+        <!-- TASK 9 -->
+        <section>
+            <h2>Task 9: Event Delegation</h2>
+
+            <ul id="delegation-list">
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn JavaScript</li>
+                <li>Practice DOM</li>
+                <li>Practice Events</li>
+            </ul>
+
+            <button id="add-delegation-item" type="button">
+                Add New Item
+            </button>
+        </section>
+
+        <!-- TASK 10 -->
+        <section>
+            <h2>Task 10: Build from Data</h2>
+
+            <input
+                id="product-search"
+                placeholder="Search products"
+            >
+
+            <p id="no-results" hidden>No results</p>
+
+            <div id="product-container"></div>
+        </section>
+
+        <!-- TASK 11 -->
+        <section>
+            <h2>Task 11: Debug Challenge</h2>
+
+            <button id="btn" type="button">Click</button>
+
+            <p class="item">A</p>
+            <p class="item">B</p>
+
+            <form id="debug-form">
+                <input id="name" placeholder="Name">
+
+                <button type="submit">Send</button>
+            </form>
+
+            <p id="out" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+</body>
+</html>
