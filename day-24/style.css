@@ -1,0 +1,109 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.5;
+    background: #f5f7fa;
+    color: #1f2937;
+}
+
+body.dark {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+section {
+    padding: 16px;
+    margin: 16px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+button,
+input,
+textarea {
+    padding: 8px;
+    margin: 4px;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.highlight {
+    background: yellow;
+    color: black;
+}
+
+.big {
+    font-size: 1.5rem;
+}
+
+.hidden {
+    display: none;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.warning {
+    color: red;
+    font-weight: bold;
+}
+
+#color-box,
+#hover-box,
+#event-parent,
+#event-child {
+    padding: 15px;
+    margin: 8px 0;
+    border: 1px solid #64748b;
+}
+
+#event-child {
+    background: lightblue;
+    color: black;
+}
+
+#product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product-card {
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    padding: 12px;
+    min-width: 150px;
+}
+
+#sample-image {
+    max-width: 180px;
+    height: auto;
+}
+
+textarea {
+    width: 100%;
+    max-width: 400px;
+    min-height: 100px;
+}
