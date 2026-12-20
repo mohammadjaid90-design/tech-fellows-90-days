@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Day 25 - JavaScript Practice</title>
+
+    <script src="script.js" defer></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 20px;
+            line-height: 1.6;
+            background: #f4f6f9;
+            color: #222;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        button {
+            padding: 9px 15px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background: #2563eb;
+            color: white;
+        }
+
+        input, select {
+            padding: 9px;
+            margin: 5px;
+        }
+
+        .dark {
+            background: #171717;
+            color: white;
+        }
+
+        .done {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+
+        #password-error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Day 25: JavaScript Practice</h1>
+
+    <!-- Task 1 -->
+    <section>
+        <h2>Task 1: localStorage Basics</h2>
+
+        <p id="welcome"></p>
+
+        <button id="forget">Forget me</button>
+    </section>
+
+    <!-- Task 5 -->
+    <section>
+        <h2>Task 5: Counters</h2>
+
+        <p>Clicks: <span id="click-count">0</span></p>
+
+        <button id="count-click">Click Count</button>
+
+        <button id="reset-click">Reset</button>
+
+        <p>Visits this session:
+            <span id="session-count">0</span>
+        </p>
+    </section>
+
+    <!-- Task 6 -->
+    <section>
+        <h2>Task 6: Theme Persistence</h2>
+
+        <button id="theme-button">Switch Theme</button>
+    </section>
+
+    <!-- Task 7 -->
+    <section>
+        <h2>Task 7: To-Do App</h2>
+
+        <form id="todo-form">
+
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="Enter your task"
+            >
+
+            <button type="submit">Add Task</button>
+
+        </form>
+
+        <button data-filter="all">All</button>
+
+        <button data-filter="active">Active</button>
+
+        <button data-filter="done">Done</button>
+
+        <button id="clear-completed">Clear Completed</button>
+
+        <p id="items-left">0 items left</p>
+
+        <ul id="todo-list"></ul>
+    </section>
+
+    <!-- Task 9 -->
+    <section>
+        <h2>Task 9: Timers</h2>
+
+        <p>Digital Clock: <span id="clock"></span></p>
+
+        <button id="copy-button">Show Copied Message</button>
+
+        <span id="copied-message"></span>
+
+        <p>Countdown: <span id="countdown">10</span></p>
+
+        <button id="start-countdown">Start</button>
+
+        <button id="stop-countdown">Stop</button>
+    </section>
+
+    <!-- Task 10 -->
+    <section>
+        <h2>Task 10: FormData</h2>
+
+        <form id="student-form">
+
+            <p>
+                Name:
+                <input type="text" name="name" required>
+            </p>
+
+            <p>
+                Email:
+                <input type="email" name="email" required>
+            </p>
+
+            <p>Gender:</p>
+
+            <label>
+                <input type="radio" name="gender" value="Male" required>
+                Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female">
+                Female
+            </label>
+
+            <p>Skills:</p>
+
+            <label>
+                <input type="checkbox" name="skills" value="HTML">
+                HTML
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="CSS">
+                CSS
+            </label>
+
+            <label>
+                <input type="checkbox" name="skills" value="JavaScript">
+                JavaScript
+            </label>
+
+            <p>
+                Course:
+
+                <select name="course" required>
+
+                    <option value="">Select Course</option>
+
+                    <option value="MERN">MERN</option>
+
+                    <option value="Web Development">
+                        Web Development
+                    </option>
+
+                </select>
+            </p>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <h3>Summary</h3>
+
+        <p id="form-summary"></p>
+
+        <h3>Saved Submissions</h3>
+
+        <div id="saved-submissions"></div>
+    </section>
+
+    <!-- Task 11 -->
+    <section>
+        <h2>Task 11: Custom Validation</h2>
+
+        <form>
+
+            <label>Password:</label>
+
+            <input
+                type="password"
+                id="password"
+                required
+                minlength="8"
+            >
+
+            <p id="password-error"></p>
+
+            <button type="submit">Test Password</button>
+
+        </form>
+    </section>
+
+</body>
+</html>
