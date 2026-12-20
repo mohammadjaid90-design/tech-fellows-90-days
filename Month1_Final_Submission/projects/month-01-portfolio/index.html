@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive student developer portfolio showcasing skills, projects and contact information.">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Student Developer | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Portfolio home">Student<span>Dev</span></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#guestbook">Guestbook</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, welcome to my portfolio</p>
+        <h1>I'm a <span>Student Developer</span></h1>
+        <p class="lead">I enjoy learning web development and building useful, responsive websites with HTML, CSS and JavaScript.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button secondary" href="#contact">Contact me</a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Decorative illustration of a laptop with code on the screen"><span class="art-window"><i></i><i></i><i></i><b>&lt;code /&gt;</b></span></div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">Introduction</p><h2>About Me</h2>
+      <div class="about-panel">
+        <p>I am a student learning frontend development. I like solving small problems, practising JavaScript and improving my projects step by step. This portfolio brings together my learning work and gives visitors a simple way to explore my skills and contact me.</p>
+        <p>My current goal is to become more confident with responsive layouts, accessible interfaces, clean code and version control using Git and GitHub.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">My toolkit</p><h2>Skills</h2>
+      <p class="section-intro">Technologies and concepts I am practising.</p>
+      <ul id="skills-list" class="skills-list" aria-label="Technical skills"></ul>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">Selected learning work</p><h2>Projects</h2>
+      <p class="section-intro">A few projects from my practice journey. Replace the sample repository links with your own project URLs before publishing.</p>
+      <div class="filter-row" role="group" aria-label="Filter projects">
+        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-button" type="button" data-filter="web" aria-pressed="false">HTML / CSS</button>
+        <button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+      </div>
+      <p id="filter-status" class="sr-status" role="status" aria-live="polite"></p>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-category="web"><span class="project-number">01</span><h3>Personal Website</h3><p>A multi-section personal website practising semantic HTML, page structure and responsive styling.</p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Project link (replace)</a></article>
+        <article class="project-card" data-category="javascript"><span class="project-number">02</span><h3>Number Guessing Game</h3><p>A browser game using random numbers, loops, conditions and input validation.</p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Project link (replace)</a></article>
+        <article class="project-card" data-category="web"><span class="project-number">03</span><h3>Responsive Landing Page</h3><p>A landing page exercise focused on spacing, typography, Flexbox and CSS Grid.</p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Project link (replace)</a></article>
+        <article class="project-card" data-category="javascript"><span class="project-number">04</span><h3>Student Marks Manager</h3><p>A JavaScript practice project for collecting marks and displaying calculated results.</p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Project link (replace)</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <p class="eyebrow">Get in touch</p><h2>Contact</h2>
+      <p class="section-intro">Use this demo form to practise validation. It does not send email to a server.</p>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" aria-describedby="contact-name-error"><p class="error" id="contact-name-error"></p></div>
+        <div class="field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" aria-describedby="contact-email-error"><p class="error" id="contact-email-error"></p></div>
+        <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" maxlength="300" aria-describedby="contact-message-error contact-counter"></textarea><p class="error" id="contact-message-error"></p><p class="counter" id="contact-counter" aria-live="polite">0 / 300</p></div>
+        <div class="actions"><button class="button primary" type="submit">Submit demo message</button><button class="button secondary" id="clear-draft" type="button">Clear draft</button></div>
+        <p id="draft-status" class="sr-status" role="status" aria-live="polite"></p><p id="contact-status" class="sr-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section" id="guestbook">
+      <p class="eyebrow">Visitor notes</p><h2>Guestbook</h2>
+      <p class="section-intro">Leave a short note. Entries are stored in this browser only.</p>
+      <form id="guest-form" novalidate>
+        <div class="field"><label for="guest-name">Your name</label><input id="guest-name" name="name" maxlength="40" aria-describedby="guest-name-error"><p class="error" id="guest-name-error"></p></div>
+        <div class="field"><label for="guest-message">Your note</label><textarea id="guest-message" name="message" maxlength="140" rows="3" aria-describedby="guest-message-error guest-counter"></textarea><p class="error" id="guest-message-error"></p><p class="counter" id="guest-counter" aria-live="polite">0 / 140</p></div>
+        <button class="button primary" type="submit">Add note</button>
+      </form>
+      <div class="guest-heading"><p id="guest-count" class="sr-status" aria-live="polite">0 notes</p><button class="button secondary" id="clear-guestbook" type="button">Clear all notes</button></div>
+      <ul id="guest-list" class="guest-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="current-year"></span> Student Developer Portfolio</p><p id="visit-message" aria-live="polite"></p></footer>
+  <button class="back-top" id="back-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
