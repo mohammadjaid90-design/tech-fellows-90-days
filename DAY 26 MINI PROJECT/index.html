@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A product catalog built with asynchronous JavaScript and the DummyJSON API.">
+  <title>Product Explorer | Day 26</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">PE</span>
+        <div>
+          <p class="eyebrow">DAY 26 MINI PROJECT</p>
+          <h1>Product Explorer</h1>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="field search-field">
+          <label for="search">Search products</label>
+          <input id="search" type="search" placeholder="Try: phone, laptop, watch" autocomplete="off">
+        </div>
+
+        <div class="field sort-field">
+          <label for="sort">Sort products</label>
+          <select id="sort">
+            <option value="default">Default</option>
+            <option value="price-asc">Price: Low to high</option>
+            <option value="price-desc">Price: High to low</option>
+            <option value="rating-desc">Rating: Highest first</option>
+          </select>
+        </div>
+
+        <button id="fav-toggle" class="button button-secondary favourite-filter"
+                type="button" aria-pressed="false">
+          ♥ Favourites only (0)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" aria-busy="false">
+    <div class="content-wrap">
+      <section class="intro">
+        <p class="eyebrow">DISCOVER YOUR NEXT FAVOURITE</p>
+        <h2>Explore the collection</h2>
+        <p>Search, sort and save products. Select Details to learn more.</p>
+      </section>
+
+      <p data-state="loading" class="state-message loading-state" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        Loading products...
+      </p>
+
+      <section data-state="error" class="state-panel" hidden>
+        <div class="state-icon" aria-hidden="true">!</div>
+        <h2>We couldn't load the products</h2>
+        <p id="error-message" role="status">Something went wrong. Please try again.</p>
+        <button id="retry" class="button button-primary" type="button">Try again</button>
+      </section>
+
+      <section data-state="empty" class="state-panel" hidden>
+        <div class="state-icon" aria-hidden="true">⌕</div>
+        <h2>No products found</h2>
+        <p id="empty-message">Try another search.</p>
+        <button id="clear-search" class="button button-secondary" type="button">Clear search</button>
+      </section>
+
+      <section data-state="success" hidden>
+        <div class="results-bar">
+          <p id="summary" role="status" aria-live="polite"></p>
+          <p class="results-note">Prices shown in USD</p>
+        </div>
+
+        <div id="grid" class="product-grid"></div>
+
+        <div class="load-more-wrap">
+          <p id="load-more-error" class="inline-error" role="status" hidden></p>
+          <button id="load-more" class="button button-primary" type="button">Load more products</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="details" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">PRODUCT DETAILS</p>
+        <h2 id="dialog-title">Product details</h2>
+      </div>
+      <button id="dialog-close" class="icon-button" type="button" aria-label="Close details">×</button>
+    </div>
+    <p id="dialog-status" role="status" aria-live="polite">Loading product details...</p>
+    <div id="dialog-content"></div>
+    <div class="dialog-footer">
+      <button id="dialog-close-bottom" class="button button-secondary" type="button">Close</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Created for Tech Fellows · 90-Day MERN Internship · Day 26</p>
+  </footer>
+</body>
+</html>
