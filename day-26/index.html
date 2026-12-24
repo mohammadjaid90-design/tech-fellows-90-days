@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 26 - Async JavaScript and Fetch</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Day 26: Asynchronous JavaScript and Fetch</h1>
+        <p>Practice Tasks 1 to 12</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Task 5: Users</h2>
+            <button id="load-users">Load Users</button>
+            <ul id="user-list"></ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 6: Error Handling</h2>
+            <button id="test-errors">Test 404 and Network Error</button>
+            <p id="error-message" role="status"></p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 7: Query Parameters</h2>
+            <button id="query-button">Run Query Examples</button>
+            <p id="query-result"></p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 8: POST, PATCH and DELETE</h2>
+            <button id="post-button">Run POST PATCH DELETE</button>
+            <p id="post-result"></p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 9: Screen States</h2>
+
+            <button id="reload-btn">Reload Posts</button>
+            <button id="retry-btn" hidden>Retry</button>
+
+            <p id="post-state" role="status" aria-live="polite">
+                Posts will appear here.
+            </p>
+
+            <input
+                type="text"
+                id="post-filter"
+                placeholder="Filter posts by title"
+            >
+
+            <ul id="post-list"></ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 10: Live Product Search</h2>
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search products..."
+            >
+
+            <p id="search-state" role="status"></p>
+            <ul id="product-list"></ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 11: Parallel Data</h2>
+
+            <button id="parallel-button">
+                Load Users and Posts
+            </button>
+
+            <ul id="user-post-counts"></ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Task 12: Debug Challenge</h2>
+
+            <button id="load">
+                Load Product Data
+            </button>
+
+            <button id="debug-button">
+                Run Debug Challenge
+            </button>
+
+            <p id="debug-result"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created for Tech Fellows Day 26 Practice.</p>
+    </footer>
+
+</body>
+</html>
